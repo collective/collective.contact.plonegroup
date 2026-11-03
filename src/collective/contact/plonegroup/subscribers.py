@@ -18,6 +18,7 @@ from Products.statusmessages.interfaces import IStatusMessage
 from zExceptions import Redirect
 from zope.component import getMultiAdapter
 from zope.component import getUtility
+from zope.component import queryUtility
 from zope.interface import alsoProvides
 from zope.interface import noLongerProvides
 from zope.lifecycleevent.interfaces import IObjectRemovedEvent
@@ -61,7 +62,10 @@ def search_value_in_objects(s_obj, ref, p_types=[], type_fields={}):
                         break
             # also lookup behaviors
             for behavior_id in fti.behaviors:
-                behavior = getUtility(IBehavior, behavior_id).interface
+                behavior = queryUtility(IBehavior, behavior_id)
+                if behavior is None:
+                    continue
+                behavior = behavior.interface
                 for name, fld in getFieldsInOrder(behavior):
                     for iface in filter_interfaces:
                         if iface.providedBy(fld) and name not in type_fields[ptype]:
