@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Own groups management (@@manage-own-groups-users) by a Member of manageable groups.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  plonegroup.robot
 Test Setup  Open a group manager browser
 Test Teardown  Close all browsers

@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Contact Plone Group settings (control panel).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  plonegroup.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

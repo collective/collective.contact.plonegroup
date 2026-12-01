@@ -1,9 +1,8 @@
 *** Settings ***
-Documentation  collective.contact.plonegroup keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.2 syntax (shared with the Plone 4.3 environment).
+Documentation  collective.contact.plonegroup keywords, built on the ui_plone6.robot keywords.
 ...            Fixture: testing.AcceptanceLayer (My organization with Department 1 (selected) and Department 2,
 ...            'director' function, 'investigators' group, Members chef (in both) and agent).
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 
 
 *** Variables ***
