@@ -1,6 +1,5 @@
 *** Settings ***
-Documentation  Plone 6 Classic UI keywords. Same keyword names and arguments as ui_plone4.robot.
-...            Robot Framework 3.2 syntax: shared with the Plone 4.3 (Python 2) environment.
+Documentation  Plone 6 Classic UI keywords.
 ...            Datagridfield: pat-datagridfield; tooltips: tooltipster (collective.contact.core forms.js).
 Resource  plone/app/robotframework/selenium.robot
 Resource  plone/app/robotframework/keywords.robot
